@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 import { getCacheTime } from '@/lib/config';
 import { DoubanItem, DoubanResult } from '@/lib/types';
 
-export const runtime = 'edge';
+
 
 interface DoubanCategoryApiResponse {
   total: number;
@@ -78,7 +78,7 @@ async function fetchDoubanData(
   }
 }
 
-export const runtime = 'nodejs';
+export const runtime = 'edge';
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
