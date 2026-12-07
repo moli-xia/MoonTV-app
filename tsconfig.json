@@ -41,6 +41,7 @@
   ],
   "exclude": [
     "node_modules",
+    "open-next.config.ts",
     "android",
     "android/**",
     "ios",
